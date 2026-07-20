@@ -1,0 +1,53 @@
+:root{
+    --main-color:rgb(229, 85, 87);
+    --second-color:#2b2f32;
+    /*--main-color:#ff7073;*/
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+   height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    font-family:"Oswald", sans-serif ;
+}
+
+.container{
+    width: 85%;
+    margin: auto;
+}
+
+section{
+    padding: 40px 0px;
+}
+
+.title1{
+    text-align: center;
+    color: #fff;
+    letter-spacing: 1px;
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+
+.title2{
+    text-align: center;
+    color: #000;
+    letter-spacing: 1px;
+    font-size: 25px;
+    margin-bottom: 30px;
+}
